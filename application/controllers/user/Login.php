@@ -25,17 +25,13 @@ $this->UserCheck->check_session();
 		$username=$_POST['username'];
 		$password= hash('sha256', $_POST['password']);        
 		 $this->load->model('UserCheck');
-         //$this->UserCheck->get_settings();		
-		//echo $username;		
-		$this->db->where('username',$username);
-		$this->db->where('password',$password);
-		$this->db->where('status','1');
-		$query=$this->db->get('users');
+		$this->load->model('Auth_model');
+         //$this->UserCheck->get_settings();
+		$result=$this->Auth_model->find_active_user($username, $password);
 
 		//$query = $this->db->get_where('admin', array('username' => $username, 'password' => $password));
 		//echo  '<pre>';
-		if ($query->num_rows()>0){
-			$result=$query->result_array();
+		if (count($result)>0){
 		$this->session->set_userdata('sid',hash('CRC32',$result[0]['uid']));
 		$this->session->set_userdata('sname',$result[0]['fullname']);
 		$this->session->set_userdata('slocation',$result[0]['location']);
@@ -47,10 +43,8 @@ $this->UserCheck->check_session();
 		$sessionlocation=$this->session->userdata('slocation');
 		$role=$this->session->userdata('role');
 		//set user profile menu starts
-		$this->db->where('role',$role);
-		$query=$this->db->get('profiles');
-		$result=$query->result_array();
-		$this->session->set_userdata('smenu',$result[0]['menu']);
+		$profile_menu=$this->Auth_model->menu_for_role($role);
+		$this->session->set_userdata('smenu',$profile_menu);
 		$custom_menu=$this->session->userdata('smenu');
 		$this->UserCheck->get_settings();
 		$this->UserCheck->getCompany();

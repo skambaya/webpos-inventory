@@ -2867,18 +2867,18 @@ $expiry=$_POST['txtExpiry'];
 
 
 //Calling global variables
-            $response_serial=$GLOBALS['response_serial'];
-            $response_dc=$GLOBALS['response_dc'];
-            $response_gc=$GLOBALS['response_gc'];
-            $response_zNumber=$GLOBALS['response_zNumber'];
-            $response_rctnum=$GLOBALS['response_rctnum'];
-            $response_rctvnum=$GLOBALS['response_rctvnum'];
-            $response_localTime=$GLOBALS['response_localTime'];
-            $response_localDate=$GLOBALS['response_localDate'];
-            $response_verificationLink=$GLOBALS['response_verificationLink'];
-            $response_referenceNumber=$GLOBALS['response_referenceNumber'];
-            $response_salesPerson=$GLOBALS['response_salesPerson'];
-            $response_http_code=$GLOBALS['http_code'];
+            $response_serial=$GLOBALS['response_serial'] ?? null;
+            $response_dc=$GLOBALS['response_dc'] ?? null;
+            $response_gc=$GLOBALS['response_gc'] ?? null;
+            $response_zNumber=$GLOBALS['response_zNumber'] ?? null;
+            $response_rctnum=$GLOBALS['response_rctnum'] ?? null;
+            $response_rctvnum=$GLOBALS['response_rctvnum'] ?? null;
+            $response_localTime=$GLOBALS['response_localTime'] ?? null;
+            $response_localDate=$GLOBALS['response_localDate'] ?? null;
+            $response_verificationLink=$GLOBALS['response_verificationLink'] ?? null;
+            $response_referenceNumber=$GLOBALS['response_referenceNumber'] ?? null;
+            $response_salesPerson=$GLOBALS['response_salesPerson'] ?? null;
+            $response_http_code=$GLOBALS['http_code'] ?? null;
 
 
 
@@ -3143,18 +3143,18 @@ $expiry=$_POST['txtExpiry'];
 
 
 //Calling global variables
-            $response_serial=$GLOBALS['response_serial'];
-            $response_dc=$GLOBALS['response_dc'];
-            $response_gc=$GLOBALS['response_gc'];
-            $response_zNumber=$GLOBALS['response_zNumber'];
-            $response_rctnum=$GLOBALS['response_rctnum'];
-            $response_rctvnum=$GLOBALS['response_rctvnum'];
-            $response_localTime=$GLOBALS['response_localTime'];
-            $response_localDate=$GLOBALS['response_localDate'];
-            $response_verificationLink=$GLOBALS['response_verificationLink'];
-            $response_referenceNumber=$GLOBALS['response_referenceNumber'];
-            $response_salesPerson=$GLOBALS['response_salesPerson'];
-            $response_http_code=$GLOBALS['http_code'];
+            $response_serial=$GLOBALS['response_serial'] ?? null;
+            $response_dc=$GLOBALS['response_dc'] ?? null;
+            $response_gc=$GLOBALS['response_gc'] ?? null;
+            $response_zNumber=$GLOBALS['response_zNumber'] ?? null;
+            $response_rctnum=$GLOBALS['response_rctnum'] ?? null;
+            $response_rctvnum=$GLOBALS['response_rctvnum'] ?? null;
+            $response_localTime=$GLOBALS['response_localTime'] ?? null;
+            $response_localDate=$GLOBALS['response_localDate'] ?? null;
+            $response_verificationLink=$GLOBALS['response_verificationLink'] ?? null;
+            $response_referenceNumber=$GLOBALS['response_referenceNumber'] ?? null;
+            $response_salesPerson=$GLOBALS['response_salesPerson'] ?? null;
+            $response_http_code=$GLOBALS['http_code'] ?? null;
 
             foreach ($Barcode as $key => $value) {
              //Computing VAT amount
@@ -4077,18 +4077,18 @@ $pcs=$_POST['txtPcs'];
 $expiry=$_POST['txtExpiry'];
 
 //Calling global variables
-            $response_serial=$GLOBALS['response_serial'];
-            $response_dc=$GLOBALS['response_dc'];
-            $response_gc=$GLOBALS['response_gc'];
-            $response_zNumber=$GLOBALS['response_zNumber'];
-            $response_rctnum=$GLOBALS['response_rctnum'];
-            $response_rctvnum=$GLOBALS['response_rctvnum'];
-            $response_localTime=$GLOBALS['response_localTime'];
-            $response_localDate=$GLOBALS['response_localDate'];
-            $response_verificationLink=$GLOBALS['response_verificationLink'];
-            $response_referenceNumber=$GLOBALS['response_referenceNumber'];
-            $response_salesPerson=$GLOBALS['response_salesPerson'];
-            $response_http_code=$GLOBALS['http_code'];
+            $response_serial=$GLOBALS['response_serial'] ?? null;
+            $response_dc=$GLOBALS['response_dc'] ?? null;
+            $response_gc=$GLOBALS['response_gc'] ?? null;
+            $response_zNumber=$GLOBALS['response_zNumber'] ?? null;
+            $response_rctnum=$GLOBALS['response_rctnum'] ?? null;
+            $response_rctvnum=$GLOBALS['response_rctvnum'] ?? null;
+            $response_localTime=$GLOBALS['response_localTime'] ?? null;
+            $response_localDate=$GLOBALS['response_localDate'] ?? null;
+            $response_verificationLink=$GLOBALS['response_verificationLink'] ?? null;
+            $response_referenceNumber=$GLOBALS['response_referenceNumber'] ?? null;
+            $response_salesPerson=$GLOBALS['response_salesPerson'] ?? null;
+            $response_http_code=$GLOBALS['http_code'] ?? null;
 
             foreach ($Barcode as $key => $value) {
                 //Computing vat amount
@@ -4839,8 +4839,8 @@ $customeraccountdata=array(
             $this->session->set_userdata('cashier',$result['saleslist']['0']['cashier']);
             $this->session->set_userdata('collected_by',$result['saleslist']['0']['collected_by']);
             $this->session->set_userdata('receipt_location',$result['saleslist']['0']['location']);
-            $this->session->set_userdata('response_verificationLink',$result['saleslist']['0']['response_verificationLink']);
-            $this->session->set_userdata('response_rctvnum',$result['saleslist']['0']['response_rctvnum']);
+            $this->session->set_userdata('response_verificationLink',$result['saleslist']['0'] ?? null);
+            $this->session->set_userdata('response_rctvnum',$result['saleslist']['0'] ?? null);
             $this->session->set_userdata('title',"SALES ORDER");
             $dates="";            
             $this->session->set_userdata('dates',$dates);
@@ -4848,7 +4848,7 @@ $customeraccountdata=array(
             // Start output buffering
  ob_start();
  $Sale_id=$this->session->userdata('sale_id');
- $params['data'] = $result['saleslist'][0]['response_verificationLink'];
+ $params['data'] = $result['saleslist'][0] ?? null;
  $params['level'] = 'H';
  $params['size'] = 10;
  // Define save path (make sure the folder is writable)
@@ -4929,9 +4929,9 @@ if($params['data']==!null){
             $this->session->set_userdata('collected_by',$result['saleslist']['0']['collected_by']);
             $this->session->set_userdata('receipt_location',$result['saleslist']['0']['location']);
             $this->session->set_userdata('title',"SALES ORDER");
-            $this->session->set_userdata('response_verificationLink',$result['saleslist']['0']['response_verificationLink']);
-            $this->session->set_userdata('response_rctvnum',$result['saleslist']['0']['response_rctvnum']);
-            $this->session->set_userdata('response_http_code',$result['saleslist']['0']['http_code']);
+            $this->session->set_userdata('response_verificationLink',$result['saleslist']['0'] ?? null);
+            $this->session->set_userdata('response_rctvnum',$result['saleslist']['0'] ?? null);
+            $this->session->set_userdata('response_http_code',$result['saleslist']['0'] ?? null);
             $dates="";            
             $this->session->set_userdata('dates',$dates);
            $this->load->library('ciqrcode');
@@ -4939,7 +4939,7 @@ if($params['data']==!null){
 // Start output buffering
 ob_start();
 $Sale_id=$this->session->userdata('sale_id');
-$params['data'] = $result['saleslist'][0]['response_verificationLink'];
+$params['data'] = $result['saleslist'][0] ?? null;
 $params['level'] = 'H';
 $params['size'] = 10;
 // Define save path (make sure the folder is writable)
@@ -5163,15 +5163,15 @@ $this->load->view('billing/shop_receipt_preview',$result);
             $this->session->set_userdata('title',"TAX INVOICE");
             $dates="";            
             $this->session->set_userdata('dates',$dates);
-            $this->session->set_userdata('response_verificationLink',$result['saleslist']['0']['response_verificationLink']);
-            $this->session->set_userdata('response_rctvnum',$result['saleslist']['0']['response_rctvnum']);
-            $this->session->set_userdata('response_http_code',$result['saleslist']['0']['http_code']);
+            $this->session->set_userdata('response_verificationLink',$result['saleslist']['0'] ?? null);
+            $this->session->set_userdata('response_rctvnum',$result['saleslist']['0'] ?? null);
+            $this->session->set_userdata('response_http_code',$result['saleslist']['0'] ?? null);
             $this->load->library('ciqrcode');
 
 // Start output buffering
 ob_start();
 $Sale_id=$this->session->userdata('sale_id');
-$params['data'] = $result['saleslist'][0]['response_verificationLink'];
+$params['data'] = $result['saleslist'][0] ?? null;
 $params['level'] = 'H';
 $params['size'] = 10;
 // Define save path (make sure the folder is writable)
