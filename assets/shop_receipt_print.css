@@ -1,0 +1,92 @@
+body{
+      margin-left:1px;
+      background-color: white;
+      
+
+    }
+    #print-btn
+{
+  display: none;
+  visibility: none;
+}
+a{
+  display: none;
+  visibility: none;
+}
+
+.invoice_header{
+ text-align: center;
+ font-weight: 600;
+ font-size: 12px;
+font-family: calibri;
+   }
+
+.invoice-number{
+    text-align: justify;
+    font-size: 10px;
+    font-family: calibri;
+
+  }
+.customer-details{
+    text-align: left;
+    font-size: 11px;
+    font-family: calibri;
+  }
+.item-list{
+    text-align: justify;
+    font-size: 10px;
+    font-family: calibri;
+    background-color: black;
+  }
+  .price{
+    text-align: left;
+    width: 200px;
+     font-size: 10px;
+  }
+  .qty{
+    text-align: right;
+    width: 100px;
+     font-size: 10px;
+  }
+  .amount{
+    text-align: right;
+    width: 200px;
+     font-size: 10px;
+  }
+.summary{
+    text-align: left;
+    font-size: 12px;
+    font-family: calibri;
+    font-weight: 500;
+  }
+  .prepared{
+        text-align: left;
+    font-size: 10px;
+    font-family: calibri;
+  }
+.bank_details{
+    text-align: left;
+    font-size: 10px;
+    font-family: calibri;
+  }
+.tagline{
+    text-align: center;
+    font-size: 12px;
+    font-family: calibri;
+  }
+  #verification{
+        padding-left: 200px;
+        font-size: 11px;
+        font-family: Arial;
+        top: 100px;
+        height: 12px;
+        width: auto;
+      }
+      #qr-box{
+        top:-120px;
+        position: relative;
+        width: 70px;
+        height: 70px;
+        margin-left: 2px;
+
+      }

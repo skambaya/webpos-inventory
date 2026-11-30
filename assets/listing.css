@@ -1,0 +1,197 @@
+body{
+  		margin-left:5px;
+  	}
+    @page
+{
+  size:A4;
+  margin: 0;
+}
+a{
+  font-size: 10px;
+  text-decoration: none;
+  color: maroon;
+  opacity: 0.8;
+  font-weight: 500;
+  padding-left: 10px;
+   padding-right: 10px;
+}
+a:hover{
+  font-size: 10px;
+  text-decoration: underline;
+  color: blue;
+  opacity: 1;
+  background: yellow;
+}
+.btn btn-primary{
+  background-color: white;
+}
+.text-center{
+  background-color: aaf;
+  padding-left: 100px;
+}
+
+    * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+      body {
+        font-family: Arial, sans-serif;
+        background-color: #f2f2f2;
+      }
+      table{
+      	border-collapse: collapse;
+  border-spacing: 0;
+  width: 100%;
+  border: 0px;
+  padding: opx;
+font-size:12px;
+align:left;
+
+      }
+
+      th{
+        padding: 0px;
+        text-align: left;
+
+
+      }
+       .txtfilter{
+        background-color: lightgreen;
+        border: 0px;
+        width: 30%;
+        position: relative;
+        margin-bottom: 1px;
+        padding:2px ;
+       }
+      .txtSelling,.txtBuying{
+        z-index: 0;
+        background: transparent;
+        border: 0px;
+        font-size: 10px;
+        width: 70px;
+        padding-right: 3px;
+        padding-left: 3px;
+        border-radius: 0px;
+        visibility: hidden;
+      }
+
+ tr:nth-child(even){
+    td{background-color: lightblue;
+        border:0px solid grey;
+      	font-family: calibri;
+      	font-size: 10px;
+        padding:0px;
+        transition-duration: 0.2s;
+        
+
+    }
+    .summary{
+        font-weight: 700;
+        font-size: 20px;
+      }
+
+}
+
+tr:hover{
+    td{       background-color: DIMgray;
+             transition-duration: 0.2s;
+             font-weight: 500;
+             color: white;
+             border:0px solid grey;
+        font-family: calibri;
+        font-size: 10px;
+        padding:0px;
+        cursor: pointer;       
+
+    }
+    .summary{
+        font-weight: 700;
+        font-size: 20px;
+      }
+
+}
+
+      td{
+      	border:0px solid grey;
+      	font-family: calibri;
+      	font-size: 10px;
+        padding-right:0px;
+        width: auto;
+      }
+
+      .summary{
+        font-weight: 700;
+        font-size: 20px;
+      }
+      
+      .container {
+        max-width: 100%;
+        width: 100%;
+        margin-left: 0px;
+        padding: 4px;
+        background-color: #fff;
+        border-radius: 5px;
+        box-shadow: 0 0 0px rgba(0, 0, 0, 0.1);
+      }
+      h1 {
+        text-align: center;
+        margin-bottom: 20px;
+      }
+      input[type="text"], input[type="date"], input[type="email"], input[type="password"], select, select option{
+        display: block;
+        width: 100%;
+        padding: 10px;
+        margin-bottom: 20px;
+        border: none;
+        border-radius: 5px;
+        box-shadow: 0 0 5px rgba(0, 0, 0, 0.1);
+        font-size: 16px;
+      }
+      input[type="submit"] {
+        margin-left: 5px;
+        background-color: #4CAF50;
+        color: #fff;
+        border: none;
+        border-radius: 5px;
+        padding: 10px 20px;
+        font-size: 16px;
+        cursor: pointer;
+      }
+      input[type="submit"]:hover {
+        background-color: #3e8e41;
+      }
+      
+  	 button{
+      background-color: greenyellow;
+      border-radius: 10px;
+      width: 100px;
+      height: 30px;
+      color: black;
+      cursor: pointer;
+      transition-duration : 0.3s;
+    }
+    button:hover{
+      width: 100px;
+      background-color:gray;
+      transition-duration : 0.6s;
+      color: white;
+      box-shadow: 1px 1px 0 0;
+
+    }
+  	h3{
+  		color: greenyellow;
+  		font-family: Calibri;
+  		font-weight: 800;
+  	}
+     /* Style the navigation bar */
+      /* Style the content section */
+    .content {
+      max-width: 100%;
+        width: 95%;
+        margin-left: 50px;
+      padding: 20px;
+      overflow: hidden;
+    }
+    
+    

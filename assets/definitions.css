@@ -1,0 +1,253 @@
+body{
+      margin-left:0px;
+    }
+    * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+      body {
+          line-height: 1.6;            /* Comfortable line height */
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+        background-color: deepskyblue;
+      }
+      .container {
+        max-width: 500px;
+        margin: 0 auto;
+        padding: 20px;
+        background-color: #fff;
+        border-radius: 5px;
+        box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        margin-top: 20px;
+      }
+      h1 {
+        text-align: center;
+        margin-bottom: 20px;
+      }
+      input[type="date"],input[type="number"],input[type="text"], input[type="email"], input[type="password"], select, select option{
+        display: block;
+        width: 100%;
+        padding: 10px;
+        margin-bottom: 20px;
+        border: none;
+        border-radius: 5px;
+        box-shadow: 0 0 5px rgba(0, 0, 0, 0.1);
+        font-size: 16px;
+        background-color: whitesmoke;
+      }
+      thisprod{
+      width: 100%;
+      background-color: black;
+      cursor:pointer;
+}
+.thiscate{
+  background-color: whitesmoke;
+}
+      input[type="submit"] {
+        margin-left: 5px;
+        background-color: skyblue;
+        color: #fff;
+        border: none;
+        border-radius: 5px;
+        padding: 10px 20px;
+        font-size: 16px;
+        cursor: pointer;
+      }
+      input[type="submit"]:hover {
+        background-color: lightblue;
+      }
+      
+     button{
+      background-color: sandybrown;
+      border-radius: 3px;
+      width: 100px;
+      height: 20px;
+      color: white;
+      cursor: pointer;
+      transition-duration : 0.3s;
+      font-size: 8;
+    }
+    button:hover{
+      width: 100px;
+      background-color:gray;
+      transition-duration : 0.6s;
+      color: white;
+      box-shadow: 0.3px 0.3px 0 0;
+      font-size: 12;
+
+    }
+    h3{
+      color: greenyellow;
+      font-family: Calibri;
+      font-weight: 800;
+    }
+    /* Style the navigation bar */
+     
+    
+    /* Style the content section */
+    .content {
+      margin-left: 200px;
+      padding: 20px;
+      overflow: hidden;
+    }
+    
+    /* Add responsive styling */
+    @media only screen and (max-width: 600px) {
+      /* Reduce the width of the navigation bar */
+
+
+
+
+      .txtBarcode{
+        width: 0px;
+        font-size: 0px;
+        position: relative;
+      }
+      .txtDescription{
+        width: 100%;
+      }
+      .txtSelling ,.txtPrice{
+        width: 70px;
+        position: inherit;
+      }
+      #txtQty{
+        width: 50px;
+      }
+      .txtAmount{
+        width: 0px;
+        font-size: 0px;
+        
+      }
+      .txtDiscount{
+        width: 0px;
+        font-size: 0px;
+        padding: 0px;
+      }
+      .table_search_control{
+        width: 100%;
+      }
+      .searched_buying, .searched_stock ,.searched_category ,.searched_tax{
+        visibility: hidden;
+        width: 0px;
+      }
+      .searched_name{
+        width: 80%;
+        position: relative;
+      }
+
+       table {
+  border-collapse: collapse;
+  border-spacing: 0;
+  width: 100%;
+  border: 0px;
+  padding-top: opx;
+  padding-bottom: opx;
+
+}
+
+  th {
+  text-align: left;
+  padding: 2px;
+  font-size:14px;
+} 
+    
+  .td {
+  text-align: left;
+  padding: 0px;
+  font-size: 8px;
+}
+  tr:nth-child(even){
+    td{background-color: lightblue;
+ 
+    
+    }
+    input[type="text"], input[type="number"]{
+      background-color: lightblue;
+    }
+  }
+
+  tr:hover{
+             background-color: oldlace;
+             transition-duration: 0.2s;
+    td{      background-color: oldlace;
+             transition-duration: 0.2s;
+             color: darkblue;
+             cursor: pointer;
+           }
+           input[type="text"], input[type="number"]{
+      background-color: oldlace;
+      cursor: pointer;
+      transition-duration: 0.2s;
+      color: darkblue;
+      font-weight: 500;
+      font-family: sans-serif;
+    }
+
+}
+      
+
+      button{
+      background-color: green;
+      border-radius: 3px;
+      width: 100%;
+      height: 20px;
+      color: white;
+      cursor: pointer;
+      transition-duration : 0.3s;
+      font-size: 8;
+      border: none;
+      padding-right: 5px;
+      padding-left: 5px
+      height: 16px;
+      font: 14px;
+    }
+
+    button:hover{
+      width: 100%;
+      background-color:gray;
+      transition-duration : 0.6s;
+      color: white;
+      box-shadow: 0.3px 0.3px 0 0;
+      font-size: 12;
+
+    }
+
+    input[type="submit"] {
+        margin-left: 0px;
+        background-color: green;
+        color: #fff;
+        border: none;
+        border-radius: 2px;
+        padding: 3px;
+        font-size: 14px;
+        cursor: pointer;
+        height:30px;
+        margin-top: 2px;
+        width: 100%;
+      }
+       input[type="submit"]:hover {
+        background-color:lightblue;
+        border: none;
+       }
+
+    .btn-save{
+    width: 100%;
+    background-color: grey;
+    color: white;
+    margin-top: 20px;
+    border: none;
+    padding: 3px;
+  }
+
+  .btn-add{
+    width: 100px;
+    background-color: skyblue;
+    color: white;
+    margin-top: 10px;
+    border: none;
+    padding: 3px;
+    width: 100%;
+  }
+    }
